@@ -1,0 +1,65 @@
+     █ 01_Homepage
+
+       ✗ Homepage status is 200
+        ↳  97% — ✓ 626 / ✗ 18
+       ✗ Homepage loaded within 5s
+        ↳  11% — ✓ 74 / ✗ 570
+
+     █ 02_Destination_Page
+
+       ✗ Destination status is 200
+        ↳  97% — ✓ 626 / ✗ 18
+       ✗ Destination page content present
+        ↳  97% — ✓ 629 / ✗ 15
+
+     █ 03_Category_Page
+
+       ✗ Category status is 200
+        ↳  79% — ✓ 511 / ✗ 133
+       ✗ Category page loaded under 5s
+        ↳  33% — ✓ 217 / ✗ 427
+
+     █ 04_Product_Search
+
+       ✗ Search status is 200
+        ↳  98% — ✓ 631 / ✗ 9
+       ✗ Search response contains data
+        ↳  99% — ✓ 634 / ✗ 6
+
+     █ 05_Product_Detail_Page
+
+       ✗ Product Detail status is OK
+        ↳  97% — ✓ 619 / ✗ 16
+       ✗ Product Detail loaded within 5s
+        ↳  19% — ✓ 123 / ✗ 512
+
+     █ 06_Return_To_Search
+
+       ✗ Return to Search status is OK
+        ↳  98% — ✓ 625 / ✗ 8
+
+     category_req_duration..........: avg=7s       min=0s       med=6.25s  max=59.83s p(90)=10.62s  p(95)=14.23s 
+     checks.........................: 75.42% ✓ 5315     ✗ 1732
+   ✗ custom_error_rate..............: 42.18% ✓ 1620     ✗ 2220
+     data_received..................: 397 MB 309 kB/s
+     data_sent......................: 3.9 MB 3.0 kB/s
+     destination_req_duration.......: avg=8.39s    min=0s       med=7.81s  max=59.91s p(90)=12.21s  p(95)=16.87s 
+     group_duration.................: avg=9.74s    min=297.18ms med=8.12s  max=1m0s   p(90)=15.49s  p(95)=21.22s 
+   ✗ homepage_req_duration..........: avg=12.91s   min=0s       med=12.8s  max=59.88s p(90)=17.53s  p(95)=20.96s 
+     http_req_blocked...............: avg=148.02ms min=0s       med=0s     max=34.69s p(90)=0s      p(95)=0s     
+     http_req_connecting............: avg=87.86ms  min=0s       med=0s     max=20.91s p(90)=0s      p(95)=0s     
+   ✗ http_req_duration..............: avg=4.65s    min=0s       med=1.56s  max=59.91s p(90)=11.72s  p(95)=14.68s 
+       { expected_response:true }...: avg=4.48s    min=72.89ms  med=1.41s  max=59.08s p(90)=11.52s  p(95)=14.2s  
+   ✗ http_req_failed................: 2.64%  ✓ 202      ✗ 7439
+     http_req_receiving.............: avg=600.56ms min=0s       med=8.17ms max=53.41s p(90)=1.24s   p(95)=2.07s  
+     http_req_sending...............: avg=2.76ms   min=0s       med=0s     max=10.67s p(90)=616.6µs p(95)=708.8µs
+     http_req_tls_handshaking.......: avg=69.32ms  min=0s       med=0s     max=27.32s p(90)=0s      p(95)=0s     
+     http_req_waiting...............: avg=4.05s    min=0s       med=1.26s  max=59.89s p(90)=10.49s  p(95)=13.21s 
+     http_reqs......................: 7641   5.934293/s
+     iteration_duration.............: avg=1m14s    min=22.77s   med=1m10s  max=3m11s  p(90)=1m54s   p(95)=2m23s  
+     iterations.....................: 629    0.488505/s
+   ✗ product_detail_req_duration....: avg=9.24s    min=0s       med=8.69s  max=56.68s p(90)=13.33s  p(95)=18.47s 
+   ✗ search_req_duration............: avg=6.77s    min=0s       med=6.47s  max=56.78s p(90)=10.25s  p(95)=11.86s 
+     successful_user_journeys.......: 41     0.031842/s
+     vus............................: 1      min=1      max=50
+     vus_max........................: 50     min=50     max=50
